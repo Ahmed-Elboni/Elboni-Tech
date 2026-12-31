@@ -51,23 +51,23 @@
 :root {
   --radius: 0.75rem;
   --background: #FFFFFF;
-  --foreground: #14231F;
+  --foreground: #101828;
   --card: #FFFFFF;
   --popover: #FFFFFF;
-  --primary: #0E5A47;
-  --secondary: #F2F6F4;
-  --muted: #F2F6F4;
+  --primary: #1F3FD6;
+  --secondary: #F3F5FA;
+  --muted: #F3F5FA;
   --accent: #9A5B00;
   --destructive: #B42318;
-  --border: #D5E0DC;
-  --input: #B9C9C3;
-  --ring: #0E5A47;
-  --card-foreground: #14231F;
-  --popover-foreground: #14231F;
-  --secondary-foreground: #14231F;
+  --border: #DDE2EE;
+  --input: #C3CBDD;
+  --ring: #1F3FD6;
+  --card-foreground: #101828;
+  --popover-foreground: #101828;
+  --secondary-foreground: #101828;
   --primary-foreground: #FFFFFF;
   --accent-foreground: #FFFFFF;
-  --muted-foreground: #52665F;
+  --muted-foreground: #525C72;
 }
 
 @layer base {
@@ -76,18 +76,18 @@
   }
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: 4rem;
   }
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
-  [dir="rtl"] body {
-    font-family: var(--font-cairo), var(--font-geist-sans), system-ui, sans-serif;
+  body {
+    font-family: var(--font-plex), system-ui, sans-serif;
   }
   ::selection {
-    background-color: rgba(14, 90, 71, 0.2);
-    color: #14231F;
+    background-color: rgba(31, 63, 214, 0.2);
+    color: #101828;
   }
 }
 
