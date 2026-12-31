@@ -2,17 +2,7 @@
 
 import * as React from "react";
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
+import { LeadForm } from "./lead-form";
 import {
   Send,
   MessageCircle,
@@ -24,20 +14,9 @@ import {
 } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { SectionHeading } from "./advantage";
-import { toast } from "sonner";
 
 export function Contact() {
   const { t, lang, waLink, phoneDisplay } = useLang();
-  const [submitted, setSubmitted] = React.useState(false);
-
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    setSubmitted(true);
-    toast.success(t("ct_success"));
-    (e.target as HTMLFormElement).reset();
-    setTimeout(() => setSubmitted(false), 4000);
-  }
-
   const contactInfo = [
     {
       icon: Mail,
@@ -93,99 +72,7 @@ export function Contact() {
             className="lg:col-span-3"
           >
             <div className="glass-strong border-gradient rounded-2xl p-6 sm:p-8">
-              {submitted ? (
-                <div className="flex flex-col items-center justify-center gap-4 py-16 text-center">
-                  <motion.div
-                    initial={{ scale: 0 }}
-                    animate={{ scale: 1 }}
-                    className="flex h-16 w-16 items-center justify-center rounded-full bg-cyan/15 text-cyan glow-cyan"
-                  >
-                    <CheckCircle2 className="h-9 w-9" />
-                  </motion.div>
-                  <p className="text-lg font-semibold text-foreground">
-                    {t("ct_success")}
-                  </p>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-5">
-                  <div className="grid gap-5 sm:grid-cols-2">
-                    <div className="space-y-1.5">
-                      <Label htmlFor="ct-name" className="text-sm text-muted-foreground">
-                        {t("ct_name")}
-                      </Label>
-                      <Input
-                        id="ct-name"
-                        required
-                        className="bg-background/60 h-11"
-                        placeholder={t("ct_name_ph")}
-                      />
-                    </div>
-                    <div className="space-y-1.5">
-                      <Label htmlFor="ct-email" className="text-sm text-muted-foreground">
-                        {t("ct_email")}
-                      </Label>
-                      <Input
-                        id="ct-email"
-                        type="email"
-                        required
-                        className="bg-background/60 h-11"
-                        placeholder={t("ct_email_ph")}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid gap-5 sm:grid-cols-2">
-                    <div className="space-y-1.5">
-                      <Label htmlFor="ct-phone" className="text-sm text-muted-foreground">
-                        {t("ct_phone")}
-                      </Label>
-                      <Input
-                        id="ct-phone"
-                        required
-                        className="bg-background/60 h-11"
-                        placeholder={t("ct_phone_ph")}
-                      />
-                    </div>
-                    <div className="space-y-1.5">
-                      <Label className="text-sm text-muted-foreground">
-                        {t("ct_service")}
-                      </Label>
-                      <Select>
-                        <SelectTrigger className="bg-background/60 h-11">
-                          <SelectValue placeholder={t("ct_service")} />
-                        </SelectTrigger>
-                        <SelectContent>
-                          <SelectItem value="woo">{t("ct_service_woo")}</SelectItem>
-                          <SelectItem value="plugin">{t("ct_service_plugin")}</SelectItem>
-                          <SelectItem value="corp">{t("ct_service_corp")}</SelectItem>
-                          <SelectItem value="maint">{t("ct_service_maint")}</SelectItem>
-                        </SelectContent>
-                      </Select>
-                    </div>
-                  </div>
-
-                  <div className="space-y-1.5">
-                    <Label htmlFor="ct-message" className="text-sm text-muted-foreground">
-                      {t("ct_message")}
-                    </Label>
-                    <Textarea
-                      id="ct-message"
-                      required
-                      rows={5}
-                      className="bg-background/60 resize-none"
-                      placeholder={t("ct_message_ph")}
-                    />
-                  </div>
-
-                  <Button
-                    type="submit"
-                    className="w-full bg-gradient-to-r from-cyan to-cyan/80 text-cyan-foreground shadow-[0_0_24px_-6px_rgba(0,240,255,0.7)] transition-all hover:shadow-[0_0_32px_-4px_rgba(0,240,255,0.9)]"
-                  >
-                    <Send className="h-4 w-4" />
-                    {t("ct_submit")}
-                  </Button>
-                </form>
-              )}
+              <LeadForm />
             </div>
           </motion.div>
 

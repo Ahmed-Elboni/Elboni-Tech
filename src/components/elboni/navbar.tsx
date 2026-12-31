@@ -43,7 +43,7 @@ export function Navbar() {
       transition={{ duration: 0.5, ease: "easeOut" }}
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "glass-strong border-b border-white/10 shadow-lg shadow-black/20"
+          ? "glass-strong border-b border-border shadow-lg shadow-black/20"
           : "bg-transparent"
       }`}
     >
@@ -73,7 +73,7 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <button
             onClick={toggle}
-            className="group inline-flex h-9 items-center gap-1.5 rounded-lg border border-white/10 bg-white/5 px-3 text-sm font-semibold text-foreground transition-colors hover:border-cyan/40 hover:bg-cyan/10 hover:text-cyan"
+            className="group inline-flex h-9 items-center gap-1.5 rounded-lg border border-border bg-white/5 px-3 text-sm font-semibold text-foreground transition-colors hover:border-cyan/40 hover:bg-cyan/10 hover:text-cyan"
             aria-label="Switch language"
           >
             <Globe className="h-4 w-4 transition-transform group-hover:rotate-180 duration-500" />
@@ -82,14 +82,14 @@ export function Navbar() {
 
           <Button
             onClick={() => open()}
-            className="hidden h-9 bg-gradient-to-r from-cyan to-cyan/80 px-4 text-sm font-semibold text-cyan-foreground shadow-[0_0_20px_-4px_rgba(0,240,255,0.6)] transition-all hover:shadow-[0_0_28px_-2px_rgba(0,240,255,0.8)] sm:inline-flex"
+            className="hidden h-9 bg-gradient-to-r from-cyan to-cyan/80 px-4 text-sm font-semibold text-cyan-foreground transition-all sm:inline-flex"
           >
             {t("nav_get_quote")}
           </Button>
 
           <button
             onClick={() => setMobileOpen((v) => !v)}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-foreground lg:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-white/5 text-foreground lg:hidden"
             aria-label="Toggle menu"
             aria-expanded={mobileOpen}
           >
@@ -105,7 +105,7 @@ export function Navbar() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="glass-strong overflow-hidden border-b border-white/10 lg:hidden"
+            className="glass-strong overflow-hidden border-b border-border lg:hidden"
           >
             <ul className="space-y-1 px-4 py-4">
               {links.map((l, i) => (

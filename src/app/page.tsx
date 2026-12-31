@@ -10,7 +10,7 @@ import { Advantage } from "@/components/elboni/advantage";
 import { Services } from "@/components/elboni/services";
 import { Portfolio } from "@/components/elboni/portfolio";
 import { Pricing } from "@/components/elboni/pricing";
-import { Testimonials } from "@/components/elboni/testimonials";
+import { Process } from "@/components/elboni/process";
 import { FAQ } from "@/components/elboni/faq";
 import { Contact } from "@/components/elboni/contact";
 import { Footer } from "@/components/elboni/footer";
@@ -23,10 +23,6 @@ export default function Home() {
       <QuoteModalProvider>
         <LegalModalProvider>
           <div className="relative flex min-h-screen flex-col overflow-x-hidden bg-background">
-            <div className="pointer-events-none fixed inset-0 -z-50">
-              <div className="absolute start-0 top-0 h-[40vh] w-[40vh] rounded-full bg-cyan/5 blur-3xl" />
-              <div className="absolute end-0 bottom-0 h-[40vh] w-[40vh] rounded-full bg-orange/5 blur-3xl" />
-            </div>
 
             <Navbar />
             <main className="flex-1">
@@ -36,7 +32,7 @@ export default function Home() {
               <Services />
               <Portfolio />
               <Pricing />
-              <Testimonials />
+              <Process />
               <FAQ />
               <Contact />
             </main>

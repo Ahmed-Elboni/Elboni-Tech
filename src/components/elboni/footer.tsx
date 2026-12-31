@@ -37,7 +37,7 @@ export function Footer() {
   }
 
   return (
-    <footer className="relative mt-auto border-t border-white/10 bg-surface/40">
+    <footer className="relative mt-auto border-t border-border bg-surface/40">
       <div className="absolute inset-0 -z-10 bg-grid opacity-10" />
       <div className="absolute inset-x-0 top-0 -z-10 h-px bg-gradient-to-r from-transparent via-cyan/40 to-transparent" />
 
@@ -66,7 +66,7 @@ export function Footer() {
                   target={s.href.startsWith("http") ? "_blank" : undefined}
                   rel={s.href.startsWith("http") ? "noopener noreferrer" : undefined}
                   aria-label={s.label}
-                  className={`flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-muted-foreground transition-colors ${s.color}`}
+                  className={`flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-white/5 text-muted-foreground transition-colors ${s.color}`}
                 >
                   <s.icon className="h-4 w-4" />
                 </a>
@@ -145,7 +145,7 @@ export function Footer() {
             </ul>
 
             {/* Legal links */}
-            <div className="mt-4 flex gap-4 border-t border-white/10 pt-4">
+            <div className="mt-4 flex gap-4 border-t border-border pt-4">
               <button
                 onClick={() => openLegal("privacy")}
                 className="inline-flex items-center gap-1.5 text-xs text-[#A78BFA] underline-offset-4 transition-colors hover:text-cyan hover:underline"
@@ -165,7 +165,7 @@ export function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-border pt-6 sm:flex-row">
           <p className="text-xs text-muted-foreground">
             © {year} ElBoni Tech. {t("footer_rights")}.
           </p>

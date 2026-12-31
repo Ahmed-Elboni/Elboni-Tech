@@ -39,8 +39,8 @@ export function Logo({
               y2="42"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stopColor="#7C3AED" />
-              <stop offset="1" stopColor="#00F0FF" />
+              <stop stopColor="#0E5A47" />
+              <stop offset="1" stopColor="#9A5B00" />
             </linearGradient>
             <linearGradient
               id={`eb-fill-${gid}`}
@@ -50,8 +50,8 @@ export function Logo({
               y2="42"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stopColor="#7C3AED" stopOpacity="0.16" />
-              <stop offset="1" stopColor="#00F0FF" stopOpacity="0.06" />
+              <stop stopColor="#0E5A47" stopOpacity="0.16" />
+              <stop offset="1" stopColor="#9A5B00" stopOpacity="0.06" />
             </linearGradient>
           </defs>
 
@@ -78,7 +78,7 @@ export function Logo({
           {/* Slash / */}
           <path
             d="M26 13 L18 31"
-            stroke="#00F0FF"
+            stroke="#9A5B00"
             strokeWidth="2.4"
             strokeLinecap="round"
           />

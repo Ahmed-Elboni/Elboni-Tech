@@ -75,7 +75,7 @@ export function FloatingWhatsApp() {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => setOpen((v) => !v)}
-            className="relative flex h-14 w-14 items-center justify-center rounded-full bg-green-400 text-black shadow-[0_0_24px_-4px_rgba(34,197,94,0.7)] transition-shadow hover:shadow-[0_0_32px_-2px_rgba(34,197,94,0.9)]"
+            className="relative flex h-14 w-14 items-center justify-center rounded-full bg-green-400 text-black transition-shadow"
             aria-label="WhatsApp chat"
           >
             {!open && (

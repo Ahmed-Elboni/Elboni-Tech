@@ -101,7 +101,7 @@ export function FAQ() {
               <AccordionItem
                 key={i}
                 value={`faq-${i}`}
-                className="glass overflow-hidden rounded-xl border-white/10 px-5 data-[state=open]:border-cyan/30 data-[state=open]:glow-cyan transition-all"
+                className="glass overflow-hidden rounded-xl border-border px-5 data-[state=open]:border-cyan/30 data-[state=open]:glow-cyan transition-all"
               >
                 <AccordionTrigger className="hover:no-underline py-5 text-start">
                   <span className="flex items-start gap-3 pe-2">

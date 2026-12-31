@@ -90,7 +90,7 @@ export function Pricing() {
               >
                 {isPopular && (
                   <div className="absolute -top-3.5 start-1/2 z-10 -translate-x-1/2 rtl:translate-x-1/2">
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-orange to-amber-500 px-3 py-1 text-xs font-bold text-orange-foreground shadow-[0_0_20px_-2px_rgba(236,72,153,0.7)]">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1 text-xs font-bold text-orange-foreground">
                       <Sparkles className="h-3.5 w-3.5" />
                       {t("pr_popular")}
                     </span>
@@ -157,12 +157,12 @@ export function Pricing() {
 
                     {/* Secondary currencies + Timeline */}
                     <div className="mt-3 flex flex-wrap items-center gap-2">
-                      <span className="inline-flex items-center gap-1 rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
+                      <span className="inline-flex items-center gap-1 rounded-lg border border-border bg-white/5 px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
                         <span className="opacity-60">~</span>
                         <span className="font-semibold text-foreground/80">{pkg.sar}</span>
                         {t("pr_sar")}
                       </span>
-                      <span className="inline-flex items-center gap-1 rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
+                      <span className="inline-flex items-center gap-1 rounded-lg border border-border bg-white/5 px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
                         <span className="opacity-60">~</span>
                         <span className="font-semibold text-foreground/80">${pkg.usd}</span>
                         {t("pr_usd")}
@@ -223,8 +223,8 @@ export function Pricing() {
                     onClick={() => open(pkg.id === "1" ? "corporate" : pkg.id === "2" ? "ecommerce" : "maintenance")}
                     className={`mt-6 w-full ${
                       isPopular
-                        ? "bg-gradient-to-r from-orange to-amber-500 text-orange-foreground shadow-[0_0_24px_-4px_rgba(236,72,153,0.7)] hover:shadow-[0_0_32px_-2px_rgba(236,72,153,0.9)]"
-                        : "bg-gradient-to-r from-cyan to-cyan/80 text-cyan-foreground shadow-[0_0_20px_-6px_rgba(139,92,246,0.6)] hover:shadow-[0_0_28px_-4px_rgba(139,92,246,0.8)]"
+                        ? "bg-accent text-orange-foreground"
+                        : "bg-gradient-to-r from-cyan to-cyan/80 text-cyan-foreground"
                     }`}
                   >
                     {cta}
